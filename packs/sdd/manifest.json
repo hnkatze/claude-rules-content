@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "name": "sdd",
+  "version": "1.0.0",
+  "description": "Spec-Driven Development — 10 phase skills (explore/propose/spec/design/tasks/apply/verify/archive/init/onboard) + 11 sub-agents + _shared utilities. Opt-in for projects using SDD workflow.",
+  "tags": ["sdd", "workflow", "planning"],
+  "dependencies": [],
+  "meta": false,
+  "agents": [
+    "agents/sdd-architect.md",
+    "agents/sdd-builder.md",
+    "agents/sdd-reviewer.md",
+    "agents/sdd-apply.md",
+    "agents/sdd-archive.md",
+    "agents/sdd-design.md",
+    "agents/sdd-explore.md",
+    "agents/sdd-propose.md",
+    "agents/sdd-spec.md",
+    "agents/sdd-tasks.md",
+    "agents/sdd-verify.md"
+  ],
+  "mcps": []
+}

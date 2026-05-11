@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "name": "git-workflow",
+  "version": "1.0.0",
+  "description": "Git/PR workflow — branch creation, PR creation, chained PRs, work-unit commits, issue creation, comment writing. Includes git-branch and git-commit agents.",
+  "tags": ["git", "workflow"],
+  "dependencies": ["git"],
+  "meta": false,
+  "agents": [
+    "agents/git-branch.md",
+    "agents/git-commit.md"
+  ],
+  "mcps": []
+}

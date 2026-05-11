@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "name": "audit",
+  "version": "1.0.0",
+  "description": "9 audit skills: orchestrator + sub-audits (a11y, code, darkmode, html, performance, styles, tailwind, typescript).",
+  "tags": ["audit", "quality"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": []
+}

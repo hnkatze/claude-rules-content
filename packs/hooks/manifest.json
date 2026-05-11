@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "name": "hooks",
+  "version": "1.0.0",
+  "description": "4 quality hooks: css-guard (Tailwind compliance), import-boundary (feature isolation), post-edit-check (TS + Angular patterns), pre-commit-audit (pre-commit). Requires bash (Git Bash or WSL on Windows).",
+  "tags": ["hooks", "quality"],
+  "dependencies": [],
+  "meta": false,
+  "hooks": {
+    "scripts": [
+      "hooks/css-guard.sh",
+      "hooks/import-boundary.sh",
+      "hooks/post-edit-check.sh",
+      "hooks/pre-commit-audit.sh"
+    ],
+    "settings": [
+      {
+        "event": "PostToolUse",
+        "matcher": "Write|Edit",
+        "command": "bash ~/.claude/hooks/css-guard.sh",
+        "statusMessage": "Checking Tailwind compliance...",
+        "timeout": 10
+      },
+      {
+        "event": "PostToolUse",
+        "matcher": "Write|Edit",
+        "command": "bash ~/.claude/hooks/import-boundary.sh",
+        "statusMessage": "Checking feature boundaries...",
+        "timeout": 10
+      },
+      {
+        "event": "PostToolUse",
+        "matcher": "Write|Edit",
+        "command": "bash ~/.claude/hooks/post-edit-check.sh %CLAUDE_FILE_PATH%",
+        "statusMessage": "Running code checks...",
+        "timeout": 10
+      },
+      {
+        "event": "PreToolUse",
+        "matcher": "Bash",
+        "command": "bash ~/.claude/hooks/pre-commit-audit.sh",
+        "statusMessage": "Running pre-commit audit...",
+        "timeout": 15
+      }
+    ]
+  },
+  "mcps": []
+}

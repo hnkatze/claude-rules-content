@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-05-09",
+  "schemaVersion": 2,
+  "updatedAt": "2026-05-11",
   "packs": {
     "typescript":     { "meta": false, "tags": ["language", "base"],          "description": "TypeScript estricto + skill typescript-standards" },
     "tailwind":       { "meta": false, "tags": ["css", "styling"],            "description": "Tailwind v4 + skill responsive + MCPs shadcn/magicui" },
@@ -14,9 +14,19 @@
     "code-quality":   { "meta": false, "tags": ["quality", "cross-cutting"],  "description": "Skills code-quality-best-practices y code-conventions" },
     "core-mcps":      { "meta": false, "tags": ["mcps", "cross-cutting"],     "description": "MCPs universales: context7, playwright, chrome-devtools" },
 
+    "agent-system":   { "meta": false, "tags": ["agents", "meta"],            "description": "Meta-tooling: agent-creator, agent-teams, skill-creator, skill-registry, find-skills" },
+    "audit":          { "meta": false, "tags": ["quality", "cross-cutting"],  "description": "Audit orchestrator + 8 sub-audits (a11y, code, darkmode, html, performance, styles, tailwind, typescript)" },
+    "developer-tools":{ "meta": false, "tags": ["tools", "dx"],               "description": "autofix, health, migrate, readme, judgment-day, sdd-team, design-md, cognitive-doc-design + 3 agents" },
+    "git-workflow":   { "meta": false, "tags": ["workflow", "cross-cutting"], "description": "branch-pr, chained-pr, work-unit-commits, issue-creation, comment-writer skills + 2 agents" },
+    "go-testing":     { "meta": false, "tags": ["go", "testing"],             "description": "Go testing patterns — go test coverage, Bubbletea teatest, golden files" },
+    "hooks":          { "meta": false, "tags": ["quality", "dx"],             "description": "Pre-commit quality hooks: css-guard, import-boundary, post-edit-check, pre-commit-audit" },
+    "personal":       { "meta": false, "tags": ["personal", "opt-in"],        "description": "Personal opt-in: communication-tone (catracho Spanish voseo)" },
+    "sdd":            { "meta": false, "tags": ["planning", "dx"],            "description": "Spec-Driven Development: 10 SDD phase skills + _shared + 11 orchestrator agents" },
+
     "angular-stack":  { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: angular + tailwind + ts + a11y + git + code-quality + core-mcps" },
+    "astro-stack":    { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: astro + tailwind + ts + a11y + git + code-quality + core-mcps" },
+    "dx-stack":       { "meta": true,  "tags": ["meta", "stack", "dx"],       "description": "Bundle: sdd + audit + git-workflow + developer-tools + agent-system + hooks + code-quality + git + core-mcps" },
     "flutter-stack":  { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: flutter + a11y + git + code-quality + core-mcps" },
-    "nextjs-stack":   { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: nextjs + tailwind + ts + a11y + git + code-quality + core-mcps" },
-    "astro-stack":    { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: astro + tailwind + ts + a11y + git + code-quality + core-mcps" }
+    "nextjs-stack":   { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: nextjs + tailwind + ts + a11y + git + code-quality + core-mcps" }
   }
 }

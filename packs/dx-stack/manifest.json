@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "name": "dx-stack",
+  "version": "1.0.0",
+  "description": "Full DX bundle — SDD planning, audit, git workflow, developer tools, agent system, quality hooks, code quality, git, and core MCPs. Combine with an *-stack pack (e.g., angular-stack) for a complete project setup.",
+  "tags": ["meta", "stack", "dx"],
+  "dependencies": [
+    "sdd",
+    "audit",
+    "git-workflow",
+    "developer-tools",
+    "agent-system",
+    "hooks",
+    "code-quality",
+    "git",
+    "core-mcps"
+  ],
+  "meta": true,
+  "mcps": []
+}

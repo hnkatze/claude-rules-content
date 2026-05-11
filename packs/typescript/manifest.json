@@ -1,0 +1,9 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "TypeScript estricto: types, patterns, naming, satisfies, branded types. Incluye skill typescript-standards.",
+  "tags": ["language", "base"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": []
+}

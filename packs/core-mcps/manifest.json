@@ -1,0 +1,34 @@
+{
+  "name": "core-mcps",
+  "version": "1.0.0",
+  "description": "MCPs universales útiles en cualquier stack: context7 (docs lookup), playwright (testing), chrome-devtools (browser debug). Sin keys, todos públicos.",
+  "tags": ["mcps", "cross-cutting"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": [
+    {
+      "name": "context7",
+      "config": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "@upstash/context7-mcp@latest"]
+      }
+    },
+    {
+      "name": "playwright",
+      "config": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["@playwright/mcp@latest"]
+      }
+    },
+    {
+      "name": "chrome-devtools",
+      "config": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "chrome-devtools-mcp@latest"]
+      }
+    }
+  ]
+}

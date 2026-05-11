@@ -1,0 +1,26 @@
+{
+  "name": "tailwind",
+  "version": "1.0.0",
+  "description": "Tailwind CSS v4: utility-first, container queries, oklch, dark mode. Incluye skill responsive + MCPs shadcn y magicui.",
+  "tags": ["css", "styling"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": [
+    {
+      "name": "shadcn",
+      "config": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["shadcn@latest", "mcp"]
+      }
+    },
+    {
+      "name": "magicuidesign",
+      "config": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "@magicuidesign/mcp@latest"]
+      }
+    }
+  ]
+}

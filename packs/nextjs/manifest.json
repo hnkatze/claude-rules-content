@@ -1,0 +1,18 @@
+{
+  "name": "nextjs",
+  "version": "1.0.0",
+  "description": "Next.js App Router: estructura, route groups, server/client components + MCP next-devtools.",
+  "tags": ["framework", "ssr"],
+  "dependencies": ["typescript", "tailwind"],
+  "meta": false,
+  "mcps": [
+    {
+      "name": "next-devtools",
+      "config": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "next-devtools-mcp@latest"]
+      }
+    }
+  ]
+}

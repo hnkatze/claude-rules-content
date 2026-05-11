@@ -1,0 +1,9 @@
+{
+  "name": "accessibility",
+  "version": "1.0.0",
+  "description": "WCAG 2.1 AA: semantic HTML, ARIA, keyboard nav, contraste.",
+  "tags": ["a11y", "cross-cutting"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": []
+}

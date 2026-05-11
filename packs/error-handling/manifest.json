@@ -1,0 +1,9 @@
+{
+  "name": "error-handling",
+  "version": "1.0.0",
+  "description": "HTTP services, interceptors, async state, loading patterns.",
+  "tags": ["patterns", "cross-cutting"],
+  "dependencies": ["typescript"],
+  "meta": false,
+  "mcps": []
+}

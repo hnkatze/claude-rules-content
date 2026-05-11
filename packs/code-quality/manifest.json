@@ -1,0 +1,9 @@
+{
+  "name": "code-quality",
+  "version": "1.0.0",
+  "description": "Skills cross-cutting: code-quality-best-practices y code-conventions.",
+  "tags": ["quality", "cross-cutting"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": []
+}

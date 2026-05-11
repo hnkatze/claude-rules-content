@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-05-09",
+  "packs": {
+    "typescript":     { "meta": false, "tags": ["language", "base"],          "description": "TypeScript estricto + skill typescript-standards" },
+    "tailwind":       { "meta": false, "tags": ["css", "styling"],            "description": "Tailwind v4 + skill responsive + MCPs shadcn/magicui" },
+    "angular":        { "meta": false, "tags": ["framework", "spa"],          "description": "Angular 19+ + skills angular y angular-developer + MCPs angular-cli/primeng" },
+    "flutter":        { "meta": false, "tags": ["framework", "mobile"],       "description": "Flutter + Riverpod + Freezed + skill flutter + MCP dart" },
+    "nextjs":         { "meta": false, "tags": ["framework", "ssr"],          "description": "Next.js App Router (rules) + MCP next-devtools" },
+    "astro":          { "meta": false, "tags": ["framework", "ssg"],          "description": "Astro feature-first (rules)" },
+    "accessibility":  { "meta": false, "tags": ["a11y", "cross-cutting"],     "description": "WCAG 2.1 AA" },
+    "error-handling": { "meta": false, "tags": ["patterns", "cross-cutting"], "description": "HTTP, async state, loading patterns" },
+    "git":            { "meta": false, "tags": ["workflow", "cross-cutting"], "description": "Conventional Commits + branch naming" },
+    "code-quality":   { "meta": false, "tags": ["quality", "cross-cutting"],  "description": "Skills code-quality-best-practices y code-conventions" },
+    "core-mcps":      { "meta": false, "tags": ["mcps", "cross-cutting"],     "description": "MCPs universales: context7, playwright, chrome-devtools" },
+
+    "angular-stack":  { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: angular + tailwind + ts + a11y + git + code-quality + core-mcps" },
+    "flutter-stack":  { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: flutter + a11y + git + code-quality + core-mcps" },
+    "nextjs-stack":   { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: nextjs + tailwind + ts + a11y + git + code-quality + core-mcps" },
+    "astro-stack":    { "meta": true,  "tags": ["meta", "stack"],             "description": "Bundle: astro + tailwind + ts + a11y + git + code-quality + core-mcps" }
+  }
+}

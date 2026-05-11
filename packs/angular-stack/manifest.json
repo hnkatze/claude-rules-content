@@ -1,0 +1,18 @@
+{
+  "name": "angular-stack",
+  "version": "1.0.0",
+  "description": "Stack completo Angular: rules + skills + cross-cutting + core-mcps + MCPs de Angular.",
+  "tags": ["meta", "stack", "angular"],
+  "dependencies": [
+    "angular",
+    "tailwind",
+    "typescript",
+    "accessibility",
+    "error-handling",
+    "git",
+    "code-quality",
+    "core-mcps"
+  ],
+  "meta": true,
+  "mcps": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "flutter-stack",
+  "version": "1.0.0",
+  "description": "Stack completo Flutter: rules + skill + cross-cutting + core-mcps + MCP dart.",
+  "tags": ["meta", "stack", "flutter"],
+  "dependencies": [
+    "flutter",
+    "accessibility",
+    "git",
+    "code-quality",
+    "core-mcps"
+  ],
+  "meta": true,
+  "mcps": []
+}

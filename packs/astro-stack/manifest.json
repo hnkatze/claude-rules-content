@@ -1,0 +1,17 @@
+{
+  "name": "astro-stack",
+  "version": "1.0.0",
+  "description": "Stack completo Astro: rules + cross-cutting + core-mcps.",
+  "tags": ["meta", "stack", "astro"],
+  "dependencies": [
+    "astro",
+    "tailwind",
+    "typescript",
+    "accessibility",
+    "git",
+    "code-quality",
+    "core-mcps"
+  ],
+  "meta": true,
+  "mcps": []
+}

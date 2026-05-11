@@ -1,0 +1,26 @@
+{
+  "name": "angular",
+  "version": "1.0.0",
+  "description": "Angular 19+: signals, standalone, OnPush, control flow, inject(). Incluye skills angular y angular-developer (27 references) + MCPs angular-cli y primeng.",
+  "tags": ["framework", "spa"],
+  "dependencies": ["typescript", "tailwind"],
+  "meta": false,
+  "mcps": [
+    {
+      "name": "angular-cli",
+      "config": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "@angular/cli", "mcp"]
+      }
+    },
+    {
+      "name": "primeng",
+      "config": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "@primeng/mcp"]
+      }
+    }
+  ]
+}

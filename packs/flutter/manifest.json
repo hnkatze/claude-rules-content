@@ -1,0 +1,19 @@
+{
+  "name": "flutter",
+  "version": "1.0.0",
+  "description": "Flutter + Riverpod 3.x + flutter_hooks + Freezed + Clean Architecture. Incluye skill flutter con references (riverpod, hooks, repository-pattern, folder-structure) + MCP dart.",
+  "tags": ["framework", "mobile"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": [
+    {
+      "name": "dart",
+      "config": {
+        "type": "stdio",
+        "command": "dart",
+        "args": ["mcp-server"],
+        "env": {}
+      }
+    }
+  ]
+}

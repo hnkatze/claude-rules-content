@@ -1,9 +1,18 @@
 {
   "name": "astro",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Astro: estructura feature-first, islands, content collections.",
   "tags": ["framework", "ssg"],
   "dependencies": ["typescript", "tailwind"],
   "meta": false,
-  "mcps": []
+  "mcps": [
+    {
+      "name": "astro-docs",
+      "config": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "@astrojs/mcp@latest"]
+      }
+    }
+  ]
 }

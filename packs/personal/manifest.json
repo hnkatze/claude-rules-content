@@ -1,0 +1,9 @@
+{
+  "name": "personal",
+  "version": "1.0.0",
+  "description": "Personal-only opt-in pack. Currently includes communication-tone (catracho Spanish voseo). Do not install unless you specifically want this style.",
+  "tags": ["personal", "opt-in"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": []
+}

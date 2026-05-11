@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "name": "agent-system",
+  "version": "1.0.0",
+  "description": "Meta-tooling for creating and managing Claude Code agents and skills — agent-creator, agent-teams, skill-creator, skill-registry, find-skills.",
+  "tags": ["agents", "meta"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": []
+}

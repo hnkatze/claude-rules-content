@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "name": "developer-tools",
+  "version": "1.0.0",
+  "description": "General-purpose developer tools — autofix, health checks, code migration, README generation, judgment-day dual review, sdd-team escalation, design-md, cognitive doc design. Includes parallel-runner, agent-forge, and docs-writer agents.",
+  "tags": ["tools", "dx"],
+  "dependencies": [],
+  "meta": false,
+  "agents": [
+    "agents/parallel-runner.md",
+    "agents/agent-forge.md",
+    "agents/docs-writer.md"
+  ],
+  "mcps": []
+}

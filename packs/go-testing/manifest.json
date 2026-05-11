@@ -1,0 +1,9 @@
+{
+  "name": "go-testing",
+  "version": "1.0.0",
+  "description": "Go testing patterns — go test coverage, Bubbletea teatest, golden files.",
+  "tags": ["go", "testing"],
+  "dependencies": [],
+  "meta": false,
+  "mcps": []
+}
